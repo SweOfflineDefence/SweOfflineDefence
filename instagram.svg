@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="142" height="44" viewBox="0 0 142 44" role="img" aria-label="Instagram">
+  <rect width="142" height="44" rx="11" fill="#1a6bbf"/>
+  <path transform="translate(15 12) scale(.8333)" fill-rule="evenodd" d="M7 0h10a7 7 0 0 1 7 7v10a7 7 0 0 1-7 7H7a7 7 0 0 1-7-7V7a7 7 0 0 1 7-7Zm0 2.2A4.8 4.8 0 0 0 2.2 7v10A4.8 4.8 0 0 0 7 21.800h10a4.800 4.800 0 0 0 4.800-4.800V7A4.800 4.800 0 0 0 17 2.200Zm5 3.640a6.160 6.160 0 1 1 0 12.320 6.160 6.160 0 0 1 0-12.320Zm0 2.160a4 4 0 1 0 0 8 4 4 0 0 0 0-8Zm6.400-3.850a1.440 1.440 0 1 1 0 2.880 1.440 1.440 0 0 1 0-2.880Z" fill="#f5c000"/>
+  <text x="46" y="27.500" font-family="Segoe UI, system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#fff">Instagram</text>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="44" viewBox="0 0 150 44" role="img" aria-label="Alla länkar">
+  <rect width="150" height="44" rx="11" fill="#1a6bbf"/>
+  <path transform="translate(5.200 4.600) scale(.136)" fill-rule="evenodd" d="M148 30 138 107.5H195L100 226 117 140H62Z" fill="#f5c000"/>
+  <text x="46" y="27.500" font-family="Segoe UI, system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#fff">Alla länkar</text>
+</svg>
